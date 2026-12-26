@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<header><h1>Art Detective ✨</h1>
+<p>Painting Style, Color and Texture Analysis System</p>
+<p>Explore the colors, textures and edges of a painting, then see its artistic fingerprint.</p>
+<a class="button" href="/analysis">Analyze a painting</a> <a class="button" href="/comparison">Compare two</a></header>
+<div class="cards">
+  <div><h3>🎨 Color</h3>Dominant colors, proportions and HSV histograms.</div>
+  <div><h3>🖌️ Texture</h3>Gabor filters at four orientations.</div>
+  <div><h3>✂️ Edges</h3>Canny edges and contours.</div>
+  <div><h3>🔮 Fingerprint</h3>48 numbers that describe a painting.</div>
+</div>
+{% endblock %}

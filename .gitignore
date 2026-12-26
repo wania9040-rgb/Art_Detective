@@ -1,0 +1,6 @@
+__pycache__/
+dataset/
+uploads/
+outputs/
+kaggle.json
+.env

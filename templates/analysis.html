@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Analyze a painting</h2>
+<div class="frames"><div class="picker" data-slot="first" data-title="Your painting"></div></div>
+<div class="tools">
+  <button data-tool="colors">🎨 Colors</button><button data-tool="texture">🖌️ Texture</button>
+  <button data-tool="edges">✂️ Edges</button><button data-tool="fingerprint">🔮 Fingerprint</button>
+</div>
+{% include "result.html" %}
+{% endblock %}

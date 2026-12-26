@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Compare two paintings</h2>
+<div class="frames">
+  <div class="picker" data-slot="first" data-title="First painting"></div>
+  <div class="picker" data-slot="second" data-title="Second painting"></div>
+</div>
+<div class="tools"><button data-tool="compare">💞 Compare</button></div>
+{% include "result.html" %}
+{% endblock %}
